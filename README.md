@@ -1,4 +1,5 @@
 
+
 ![image](https://github.com/YanChen-ing/YCIMutilevelMenuDemo/blob/master/preview.gif)
 
 # YCIMutilevelMenu
@@ -214,6 +215,8 @@ typedef NS_ENUM(NSUInteger, YCIMenuType) {
 ```
 @interface YCILetterIndexTable : UIView<YCIMenuProtocol>
 
+@end
+
 ```
 
 **请不要在内部调用`-reloadData`,防止出现刷新问题**
@@ -234,6 +237,4 @@ typedef NS_ENUM(NSUInteger, YCIMenuType) {
 
 Date         | Notes
 ------------ | -------------
-2016.07.11   | 新建说明文档  
-
-
+2016.07.11   | 新建说明文档
